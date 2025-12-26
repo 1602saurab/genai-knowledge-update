@@ -1,0 +1,7 @@
+RAG stands for Retrieval Augmented Generation.
+RAG helps LLMs answer using external knowledge.
+Fine-tuning is expensive compared to RAG.
+Vector databases store embeddings for semantic search.
+Cosine similarity is used to compare embeddings.
+Python is general purpose highl-level programming language . 
+MCP Server is used for return the latest information . 
